@@ -1,10 +1,10 @@
-# Peters-Journey-to-Success
+# Peters Journey to Success
 
-This is an educational HTML project from dotcampus done or created to prove my learning journey on HTML
+This is an educational HTML project from dotcampus created to showcase my learning journey on HTML
 
 ## Technology Used:
 
-**HTML** - Used to structure the website content
+**HTML5** - Used to structure the website content
 
 ## Sections:
 
@@ -21,7 +21,7 @@ This is an educational HTML project from dotcampus done or created to prove my l
 
   ## Purpose:
 
-  This project was effective to the growth of my learning phase and to make sure i go through with knowing my HTML semantics and structuring
+  This project demonstrates my ability to learn and practise structuring website contents using HTML
 
   ## Author
 
